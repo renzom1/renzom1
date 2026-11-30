@@ -1,6 +1,6 @@
 # Hi, I'm Renzo Micchia
 
-### Aspiring Data Analyst | Data Engineer
+### Data Analyst | Data Engineer | Physics graduate (UNLP, June 2026)
 
 Physics graduate transitioning into Data Engineering and Data Analysis, with a strong background in quantitative analysis, programming, and problem solving.
 
@@ -12,17 +12,17 @@ I'm currently building practical data projects focused on data ingestion, ETL pi
 
 ### [data-warehouse-project](https://github.com/renzom1/data-warehouse-project)
 
-Data Warehouse project built in SQL Server integrating CRM and ERP data through a Medallion Architecture, with Bronze, Silver, and Gold layers.
+SQL Server data warehouse integrating CRM and ERP data with a Medallion architecture (Bronze, Silver, Gold) and a star schema in the Gold layer. Includes data quality checks, a reproducible rebuild from the repo, a log of design decisions, and an analytical layer of six SQL analyses on revenue trends, average order value, product mix, repeat purchasing, revenue concentration and geography.
+Based on the project structure from Data With Baraa, extended with the rebuild, an ingestion fix and the analysis layer.
 
-**Focus:** SQL Server · T-SQL · Data Warehousing · Dimensional Modeling · ETL · Data Quality · Git
+**Focus:** SQL Server, T-SQL, Data Warehousing, Dimensional Modeling, Surrogate Keys, Data Quality, Window Functions, Business Analysis, Git
 
 ---
 
-### [job-market-data-pipeline](https://github.com/renzom1/job-market-data-pipeline)
+### [vaca-muerta-decline-analysis](https://github.com/renzom1/vaca-muerta-decline-analysis)
+Decline curve analysis of 1,471 horizontal shale-oil wells in Vaca Muerta using public production data. Fits a modified hyperbolic Arps model per well (1,095 accepted, with quality rules set before fitting) and estimates EUR with P10, P50 and P90 by concession area, with bootstrap intervals. Backtesting on a 12-month hidden period is in progress.
 
-Data engineering project focused on analyzing the evolution of the technology job market over time.
-
-**Focus:** Python · SQL · Data Modeling · APIs · ETL · Data Analysis · Git
+**Focus:** Python, pandas, SciPy, DuckDB, SQL, Curve Fitting, Time Series, Bootstrap, Data Quality, Git
 
 ---
 
@@ -64,7 +64,7 @@ My academic background involved quantitative analysis, programming, computationa
 
 ## What I'm Looking For
 
-I'm currently looking for opportunities as a **Junior Data Engineer** or **Data Analyst**, where I can contribute to real-world data projects while continuing to grow as a data professional.
+I'm currently looking for opportunities as a **Junior Data Analyst** or **Data Engineer**, where I can contribute to real-world data projects while continuing to grow as a data professional.
 
 ---
 
