@@ -1,10 +1,8 @@
 # Hi, I'm Renzo Micchia
 
-### Data Analyst | Data Engineer | Physics graduate (UNLP, June 2026)
+### Data Analyst | SQL · Python · Power BI | Physics graduate (UNLP, 2026)
 
-Physics graduate transitioning into Data Engineering and Data Analysis, with a strong background in quantitative analysis, programming, and problem solving.
-
-I'm currently building practical data projects focused on data ingestion, ETL pipelines, SQL, data modeling, APIs, and cloud technologies.
+Physics graduate turning a background in quantitative analysis and scientific computing into data analysis. I build end-to-end projects, from raw, messy data to clean models, SQL analyses and dashboards that answer business questions.
 
 ---
 
@@ -44,13 +42,17 @@ End-to-end data pipeline that collects, processes, stores, and analyzes World Cu
 
 ## Technical Skills
 
-**Languages:** Python · SQL
+**Languages:** Python · SQL (T-SQL)
 
-**Data Engineering:** ETL · REST APIs · Data Modeling · Data Pipelines · Data Warehouse · SQL Server · T-SQL · SQLite
+**Data Analysis:** pandas · SciPy · Exploratory Data Analysis · Statistical Modeling (curve fitting, bootstrap) · Time Series
 
-**Tools:** Git · GitHub · VSCode
+**Visualization:** Power BI (Power Query, DAX) · Matplotlib
 
-**Visualization:** Power BI
+**Databases:** SQL Server · SQLite · DuckDB
+
+**Data Pipelines & Modeling:** ETL Pipelines · REST APIs · JSON/CSV Ingestion · Data Quality Checks · Data Warehousing (Medallion Architecture) · Dimensional Modeling (Star Schema)
+
+**Tools:** Git · GitHub · VS Code
 
 ---
 
@@ -58,13 +60,13 @@ End-to-end data pipeline that collects, processes, stores, and analyzes World Cu
 
 I hold a degree in Physics from Universidad Nacional de La Plata.
 
-My academic background involved quantitative analysis, programming, computational methods, and scientific research. I'm now applying that analytical and problem-solving background to data engineering and data analysis.
+My academic background involved quantitative analysis, programming, computational methods, and scientific research. I'm now applying that analytical and problem-solving background to data analysis projects.
 
 ---
 
 ## What I'm Looking For
 
-I'm currently looking for opportunities as a **Junior Data Analyst** or **Data Engineer**, where I can contribute to real-world data projects while continuing to grow as a data professional.
+I'm currently looking for opportunities as a **Junior Data Analyst** (also open to BI and Analytics Engineering roles), where I can turn data into decisions while continuing to grow as a data professional.
 
 ---
 
