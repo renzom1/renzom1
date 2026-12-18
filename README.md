@@ -8,6 +8,13 @@ Physics graduate turning a background in quantitative analysis and scientific co
 
 ## Featured Projects
 
+### [vaca-muerta-decline-analysis](https://github.com/renzom1/vaca-muerta-decline-analysis)
+Decline curve analysis of 1,471 horizontal shale-oil wells in Vaca Muerta using public production data. Fits a modified hyperbolic Arps model per well (1,095 accepted, with quality rules set before fitting) and estimates EUR with P10, P50 and P90 by concession area, with bootstrap intervals. Backtesting on a 12-month hidden period is in progress.
+
+**Focus:** Python, pandas, SciPy, DuckDB, SQL, Curve Fitting, Time Series, Bootstrap, Data Quality, Git
+
+---
+
 ### [data-warehouse-project](https://github.com/renzom1/data-warehouse-project)
 
 SQL Server data warehouse integrating CRM and ERP data with a Medallion architecture (Bronze, Silver, Gold) and a star schema in the Gold layer. Includes data quality checks, a reproducible rebuild from the repo, a log of design decisions, and an analytical layer of six SQL analyses on revenue trends, average order value, product mix, repeat purchasing, revenue concentration and geography.
@@ -15,12 +22,6 @@ Based on the project structure from Data With Baraa, extended with the rebuild, 
 
 **Focus:** SQL Server, T-SQL, Data Warehousing, Dimensional Modeling, Surrogate Keys, Data Quality, Window Functions, Business Analysis, Git
 
----
-
-### [vaca-muerta-decline-analysis](https://github.com/renzom1/vaca-muerta-decline-analysis)
-Decline curve analysis of 1,471 horizontal shale-oil wells in Vaca Muerta using public production data. Fits a modified hyperbolic Arps model per well (1,095 accepted, with quality rules set before fitting) and estimates EUR with P10, P50 and P90 by concession area, with bootstrap intervals. Backtesting on a 12-month hidden period is in progress.
-
-**Focus:** Python, pandas, SciPy, DuckDB, SQL, Curve Fitting, Time Series, Bootstrap, Data Quality, Git
 
 ---
 
